@@ -1,1 +1,1 @@
-// senzory: zatim prazdne, viz docs/api.md
+// senzory: zatim prazdne

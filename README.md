@@ -90,7 +90,6 @@ Moje vlastní držáky jsou ve složce [`modely/`](modely/) (`middlepart.stl`, `
 
 | Soubor / složka | Obsah |
 |---|---|
-| `test_motoru.ino` | test motorů jeden po druhém přes Serial Monitor |
 | `images/` | fotky autíčka |
 | `modely/` | moje 3D modely (STL) |
 | `roboticke_auto/` | podklady původního auta, beze změn |
@@ -98,3 +97,7 @@ Moje vlastní držáky jsou ve složce [`modely/`](modely/) (`middlepart.stl`, `
 ## Poznámka k AI
 
 Všechny dosavadní `.ino` soubory v tomto repozitáři jsem vygeneroval pomocí AI. Slouží jen k otestování hardwaru a nejsou finálním softwarem autíčka.
+
+## Licence
+
+Licence v souboru `LICENSE` se nevztahuje na složku `roboticke_auto/`, která obsahuje práci původního autora.
